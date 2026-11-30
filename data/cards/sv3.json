@@ -2,7 +2,7 @@
   "pack": "拡張パック「黒炎の支配者」",
   "packSlug": "sv3",
   "source": "surugaya",
-  "collectedAt": "2026-11-28T03:41:08.905Z",
+  "collectedAt": "2026-11-30T04:04:21.918Z",
   "count": 175,
   "cards": [
     {
@@ -11,11 +11,10 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104843",
-      "surugayaPrice": 580,
-      "surugayaSoldOut": false,
-      "raritySlug": "n",
-      "surugayaBuyPrice": null
+      "surugayaUrl": "/product/other/GN104843",
+      "surugayaPrice": 290,
+      "surugayaSoldOut": true,
+      "raritySlug": "n"
     },
     {
       "name": "ナゾノクサ",

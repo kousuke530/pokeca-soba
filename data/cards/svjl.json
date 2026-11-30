@@ -2,7 +2,7 @@
   "pack": "バトルマスターデッキ テラスタル リザードンex",
   "packSlug": "svjl",
   "source": "surugaya",
-  "collectedAt": "2026-11-29T01:36:11.825Z",
+  "collectedAt": "2026-11-30T04:07:06.667Z",
   "count": 21,
   "cards": [
     {
@@ -33,9 +33,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN511204",
-      "surugayaPrice": 520,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GN511204",
+      "surugayaPrice": 340,
+      "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": null
     },
@@ -67,11 +67,10 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN511207",
-      "surugayaPrice": 520,
-      "surugayaSoldOut": false,
-      "raritySlug": "n",
-      "surugayaBuyPrice": null
+      "surugayaUrl": "/product/other/GN511207",
+      "surugayaPrice": 150,
+      "surugayaSoldOut": true,
+      "raritySlug": "n"
     },
     {
       "name": "ビッパ",

@@ -2,7 +2,7 @@
   "pack": "拡張パック「古代の咆哮」",
   "packSlug": "sv4k",
   "source": "surugaya",
-  "collectedAt": "2026-11-28T03:41:42.350Z",
+  "collectedAt": "2026-11-30T04:04:57.442Z",
   "count": 96,
   "cards": [
     {
@@ -879,14 +879,14 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "【ランクB】アマージョex",
+      "name": "アマージョex",
       "cardNumber": "080/066",
       "rarity": "SR",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "/product/detail/GB228504?tenpo_cd=400500",
-      "surugayaPrice": 380,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN228504",
+      "surugayaPrice": 480,
+      "surugayaSoldOut": false,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
@@ -1052,11 +1052,10 @@
       "rarity": "UR",
       "category": "ポケモンのどうぐ",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN228518",
-      "surugayaPrice": 480,
-      "surugayaSoldOut": false,
-      "raritySlug": "ur",
-      "surugayaBuyPrice": null
+      "surugayaUrl": "/product/other/GN228518",
+      "surugayaPrice": 280,
+      "surugayaSoldOut": true,
+      "raritySlug": "ur"
     },
     {
       "name": "基本あくエネルギー",
