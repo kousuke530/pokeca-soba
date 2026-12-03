@@ -2,7 +2,7 @@
   "pack": "拡張パック「ムニキスゼロ」",
   "packSlug": "m3",
   "source": "surugaya",
-  "collectedAt": "2026-12-02T05:48:37.391Z",
+  "collectedAt": "2026-12-03T01:27:48.701Z",
   "count": 117,
   "cards": [
     {
@@ -671,9 +671,9 @@
       "rarity": "RR",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU584321",
-      "surugayaPrice": 980,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU584321",
+      "surugayaPrice": 690,
+      "surugayaSoldOut": true,
       "raritySlug": "rr",
       "surugayaBuyPrice": 400
     },
@@ -1160,7 +1160,7 @@
       "category": "グッズ",
       "energyType": "",
       "surugayaUrl": "/product/other/GU584295",
-      "surugayaPrice": 200,
+      "surugayaPrice": 210,
       "surugayaSoldOut": true,
       "raritySlug": "sr"
     },
