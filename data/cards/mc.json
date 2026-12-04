@@ -2,7 +2,7 @@
   "pack": "スタートデッキ100 バトルコレクション",
   "packSlug": "mc",
   "source": "surugaya",
-  "collectedAt": "2026-12-03T01:27:34.963Z",
+  "collectedAt": "2026-12-04T03:11:01.581Z",
   "count": 656,
   "cards": [
     {
@@ -387,11 +387,11 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "/product/other/GU542971",
-      "surugayaPrice": 980,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542902",
+      "surugayaPrice": 1280,
+      "surugayaSoldOut": false,
       "raritySlug": "n",
-      "surugayaBuyPrice": 400
+      "surugayaBuyPrice": 500
     },
     {
       "name": "インフルエンサーの紹介",
@@ -1072,7 +1072,7 @@
       "category": "ポケモン",
       "energyType": "炎",
       "surugayaUrl": "/product/other/GU542981",
-      "surugayaPrice": 2710,
+      "surugayaPrice": 2769,
       "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 1000
@@ -3136,8 +3136,8 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GU543011",
-      "surugayaPrice": 180,
+      "surugayaUrl": "/product/other/GU542934",
+      "surugayaPrice": 150,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -7044,9 +7044,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542888",
-      "surugayaPrice": 1980,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU542888",
+      "surugayaPrice": 1680,
+      "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 800
     },
@@ -7200,9 +7200,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542897",
-      "surugayaPrice": 7480,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU542897",
+      "surugayaPrice": 6000,
+      "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 3500
     },
@@ -7224,9 +7224,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542899",
-      "surugayaPrice": 8480,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU542899",
+      "surugayaPrice": 8280,
+      "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 4000
     },
@@ -7248,9 +7248,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542901",
-      "surugayaPrice": 26800,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU542901",
+      "surugayaPrice": 23800,
+      "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 15000
     },

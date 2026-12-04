@@ -2,7 +2,7 @@
   "pack": "拡張パック「サイバージャッジ」",
   "packSlug": "sv5m",
   "source": "surugaya",
-  "collectedAt": "2026-12-03T01:20:24.014Z",
+  "collectedAt": "2026-12-04T03:03:12.748Z",
   "count": 100,
   "cards": [
     {
@@ -999,14 +999,14 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "暗号マニアの解読",
+      "name": "【ランクB】暗号マニアの解読",
       "cardNumber": "090/071",
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN369901",
-      "surugayaPrice": 680,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GB369901?tenpo_cd=201202",
+      "surugayaPrice": 1210,
+      "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
