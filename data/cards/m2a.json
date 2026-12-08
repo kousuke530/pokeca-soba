@@ -2,7 +2,7 @@
   "pack": "ハイクラスパック 「MEGAドリームex」",
   "packSlug": "m2a",
   "source": "surugaya",
-  "collectedAt": "2026-12-06T10:33:44.172Z",
+  "collectedAt": "2026-12-08T00:35:33.896Z",
   "count": 368,
   "cards": [
     {
@@ -39,12 +39,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "ヤンヤンマ(ボールミラー)",
+      "name": "ヤンヤンマ(エネルギーミラー)",
       "cardNumber": "002/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519668",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519550",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -94,12 +94,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "カラサリス(エネルギーミラー)",
+      "name": "カラサリス(ボールミラー)",
       "cardNumber": "005/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519552",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519670",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -160,12 +160,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "ドクケイル(ボールミラー)",
+      "name": "ドクケイル(エネルギーミラー)",
       "cardNumber": "008/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519673",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519555",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -231,7 +231,7 @@
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "/product/other/GU519558",
+      "surugayaUrl": "/product/detail/GU519558?tenpo_cd=410018",
       "surugayaPrice": 139,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
@@ -270,12 +270,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "イシズマイ(ボールミラー)",
+      "name": "イシズマイ(エネルギーミラー)",
       "cardNumber": "013/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519678",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519560",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -809,14 +809,14 @@
       "raritySlug": "n"
     },
     {
-      "name": "ユキハミ(エネルギーミラー)",
+      "name": "ユキハミ(ボールミラー)",
       "cardNumber": "040/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519582",
-      "surugayaPrice": 180,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GU519697?tenpo_cd=201202",
+      "surugayaPrice": 220,
+      "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
     {
@@ -974,12 +974,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "シビビール(ボールミラー)",
+      "name": "シビビール(エネルギーミラー)",
       "cardNumber": "048/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "雷",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519704",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519589",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -1166,7 +1166,7 @@
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "雷",
-      "surugayaUrl": "/product/other/GU519596",
+      "surugayaUrl": "/product/detail/GU519596?tenpo_cd=410018",
       "surugayaPrice": 137,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
@@ -1408,8 +1408,8 @@
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GU519719",
-      "surugayaPrice": 160,
+      "surugayaUrl": "/product/detail/GU519719?tenpo_cd=201170",
+      "surugayaPrice": 280,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -1585,10 +1585,9 @@
       "category": "ポケモン",
       "energyType": "超",
       "surugayaUrl": "/product/other/GU519777",
-      "surugayaPrice": 300,
+      "surugayaPrice": 294,
       "surugayaSoldOut": true,
-      "raritySlug": "mirror",
-      "surugayaBuyPrice": null
+      "raritySlug": "mirror"
     },
     {
       "name": "レイスポス",
@@ -1618,7 +1617,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GU519799",
+      "surugayaUrl": "/product/detail/GU519799?tenpo_cd=410050",
       "surugayaPrice": 50,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -1629,7 +1628,7 @@
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GU519615",
+      "surugayaUrl": "/product/detail/GU519615?tenpo_cd=201170",
       "surugayaPrice": 180,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
@@ -1651,8 +1650,8 @@
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GU519778",
-      "surugayaPrice": 120,
+      "surugayaUrl": "/product/detail/GU519778?tenpo_cd=400570",
+      "surugayaPrice": 180,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -1712,12 +1711,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "チャーレム(ボールミラー)",
+      "name": "チャーレム(エネルギーミラー)",
       "cardNumber": "085/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519729",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519619",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -1728,7 +1727,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GU519800",
+      "surugayaUrl": "/product/detail/GU519800?tenpo_cd=201170",
       "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -1740,9 +1739,10 @@
       "category": "ポケモン",
       "energyType": "闘",
       "surugayaUrl": "/product/other/GU519620",
-      "surugayaPrice": 170,
+      "surugayaPrice": 330,
       "surugayaSoldOut": true,
-      "raritySlug": "mirror"
+      "raritySlug": "mirror",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ソルロック",
@@ -1750,7 +1750,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GU519869",
+      "surugayaUrl": "/product/detail/GU519869?tenpo_cd=410018",
       "surugayaPrice": 49,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -1772,8 +1772,8 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GU519870",
-      "surugayaPrice": 39,
+      "surugayaUrl": "/product/detail/GU519870?tenpo_cd=201170",
+      "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -1827,7 +1827,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GU519872",
+      "surugayaUrl": "/product/detail/GU519872?tenpo_cd=410018",
       "surugayaPrice": 37,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -1866,12 +1866,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "ヤンチャム(エネルギーミラー)",
+      "name": "ヤンチャム(ボールミラー)",
       "cardNumber": "093/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519625",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519735",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -1899,12 +1899,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "タンドン(ボールミラー)",
+      "name": "タンドン(エネルギーミラー)",
       "cardNumber": "095/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519736",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519626",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -1921,12 +1921,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "トロッゴン(エネルギーミラー)",
+      "name": "トロッゴン(ボールミラー)",
       "cardNumber": "096/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519627",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519737",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -2131,12 +2131,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "ガラル マッスグマ(ボールミラー)",
+      "name": "ガラル マッスグマ(エネルギーミラー)",
       "cardNumber": "106/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519741",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519636",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -2224,8 +2224,8 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "/product/other/GU519885",
-      "surugayaPrice": 50,
+      "surugayaUrl": "/product/detail/GU519885?tenpo_cd=410018",
+      "surugayaPrice": 59,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -2340,12 +2340,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "キリキザン(エネルギーミラー)",
+      "name": "キリキザン(ボールミラー)",
       "cardNumber": "117/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "鋼",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519644",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519749",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -2455,20 +2455,20 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "ドラゴン",
-      "surugayaUrl": "/product/other/GU519891",
-      "surugayaPrice": 50,
+      "surugayaUrl": "/product/detail/GU519891?tenpo_cd=410018",
+      "surugayaPrice": 59,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
-      "name": "ミニリュウ(エネルギーミラー)",
+      "name": "ミニリュウ(ボールミラー)",
       "cardNumber": "124/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "ドラゴン",
-      "surugayaUrl": "/product/detail/GU519648?tenpo_cd=201206",
-      "surugayaPrice": 150,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519753",
+      "surugayaPrice": 180,
+      "surugayaSoldOut": false,
       "raritySlug": "mirror"
     },
     {
@@ -2555,7 +2555,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "ドラゴン",
-      "surugayaUrl": "/product/other/GU519808",
+      "surugayaUrl": "/product/detail/GU519808?tenpo_cd=410018",
       "surugayaPrice": 37,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -2605,12 +2605,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "オンバーン(ボールミラー)",
+      "name": "オンバーン(エネルギーミラー)",
       "cardNumber": "131/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "ドラゴン",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519759",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519654",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -2859,12 +2859,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "ホップのウッウ(エネルギーミラー)",
+      "name": "ホップのウッウ(ボールミラー)",
       "cardNumber": "143/193",
       "rarity": "ミラー",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519665",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519770",
       "surugayaPrice": 180,
       "surugayaSoldOut": false,
       "raritySlug": "mirror"
@@ -2919,7 +2919,7 @@
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519904",
+      "surugayaUrl": "/product/detail/GU519904?tenpo_cd=201170",
       "surugayaPrice": 50,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -3029,8 +3029,8 @@
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519914",
-      "surugayaPrice": 60,
+      "surugayaUrl": "/product/detail/GU519914?tenpo_cd=201170",
+      "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3051,8 +3051,8 @@
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519916",
-      "surugayaPrice": 70,
+      "surugayaUrl": "/product/detail/GU519916?tenpo_cd=400111",
+      "surugayaPrice": 108,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3216,7 +3216,7 @@
       "rarity": "ノーマル",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519931",
+      "surugayaUrl": "/product/detail/GU519931?tenpo_cd=201170",
       "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -3227,8 +3227,8 @@
       "rarity": "ノーマル",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519932",
-      "surugayaPrice": 60,
+      "surugayaUrl": "/product/detail/GU519932?tenpo_cd=201170",
+      "surugayaPrice": 100,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3337,7 +3337,7 @@
       "rarity": "ノーマル",
       "category": "スタジアム",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519942",
+      "surugayaUrl": "/product/detail/GU519942?tenpo_cd=410018",
       "surugayaPrice": 37,
       "surugayaSoldOut": true,
       "raritySlug": "n"
@@ -3414,8 +3414,8 @@
       "rarity": "ノーマル",
       "category": "エネルギー",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519949",
-      "surugayaPrice": 60,
+      "surugayaUrl": "/product/detail/GU519949?tenpo_cd=410018",
+      "surugayaPrice": 79,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3425,8 +3425,8 @@
       "rarity": "ノーマル",
       "category": "エネルギー",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU519950",
-      "surugayaPrice": 60,
+      "surugayaUrl": "/product/detail/GU519950?tenpo_cd=201170",
+      "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3919,7 +3919,7 @@
       "category": "ポケモン",
       "energyType": "雷",
       "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519469",
-      "surugayaPrice": 2980,
+      "surugayaPrice": 2140,
       "surugayaSoldOut": false,
       "raritySlug": "sar",
       "surugayaBuyPrice": 1000
@@ -4027,7 +4027,7 @@
       "category": "ポケモン",
       "energyType": "鋼",
       "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU519478",
-      "surugayaPrice": 2680,
+      "surugayaPrice": 2980,
       "surugayaSoldOut": false,
       "raritySlug": "sar",
       "surugayaBuyPrice": 1200
@@ -4075,7 +4075,7 @@
       "category": "サポート",
       "energyType": "",
       "surugayaUrl": "/product/other/GU519482",
-      "surugayaPrice": 500,
+      "surugayaPrice": 490,
       "surugayaSoldOut": true,
       "raritySlug": "sar",
       "surugayaBuyPrice": null
