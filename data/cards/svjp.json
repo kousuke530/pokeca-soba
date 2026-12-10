@@ -2,8 +2,8 @@
   "pack": "バトルマスターデッキ パオジアンex",
   "packSlug": "svjp",
   "source": "surugaya",
-  "collectedAt": "2026-12-09T01:30:07.327Z",
-  "count": 16,
+  "collectedAt": "2026-12-10T00:25:55.182Z",
+  "count": 17,
   "cards": [
     {
       "name": "オリジンパルキアV",
@@ -136,6 +136,17 @@
       "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN511234",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
+      "raritySlug": "n"
+    },
+    {
+      "name": "ふしぎなアメ",
+      "cardNumber": "013/019",
+      "rarity": "ノーマル",
+      "category": "グッズ",
+      "energyType": "",
+      "surugayaUrl": "/product/detail/GN511235?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {

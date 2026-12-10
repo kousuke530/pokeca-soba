@@ -2,8 +2,8 @@
   "pack": "拡張パック「バトルパートナーズ」",
   "packSlug": "sv9",
   "source": "surugaya",
-  "collectedAt": "2026-12-09T01:32:29.850Z",
-  "count": 170,
+  "collectedAt": "2026-12-10T00:28:03.083Z",
+  "count": 171,
   "cards": [
     {
       "name": "ミュウex",
@@ -345,6 +345,17 @@
       "surugayaPrice": 49,
       "surugayaSoldOut": true,
       "raritySlug": "rr"
+    },
+    {
+      "name": "ハイパーボール",
+      "cardNumber": "018/045",
+      "rarity": "ノーマル",
+      "category": "グッズ",
+      "energyType": "",
+      "surugayaUrl": "/product/detail/GN833009?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
+      "raritySlug": "n"
     },
     {
       "name": "フリーザー",

@@ -2,8 +2,8 @@
   "pack": "デッキビルドBOX バトルパートナーズ",
   "packSlug": "svn",
   "source": "surugaya",
-  "collectedAt": "2026-12-09T01:32:35.411Z",
-  "count": 36,
+  "collectedAt": "2026-12-10T00:28:08.849Z",
+  "count": 37,
   "cards": [
     {
       "name": "ミュウex",
@@ -146,6 +146,17 @@
       "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN833008",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
+      "raritySlug": "n"
+    },
+    {
+      "name": "ハイパーボール",
+      "cardNumber": "018/045",
+      "rarity": "ノーマル",
+      "category": "グッズ",
+      "energyType": "",
+      "surugayaUrl": "/product/detail/GN833009?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {

@@ -2,8 +2,8 @@
   "pack": "スタートデッキ100 バトルコレクション",
   "packSlug": "mc",
   "source": "surugaya",
-  "collectedAt": "2026-12-09T01:37:36.629Z",
-  "count": 656,
+  "collectedAt": "2026-12-10T00:32:46.409Z",
+  "count": 657,
   "cards": [
     {
       "name": "アイアント",
@@ -1149,11 +1149,10 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "/product/other/GU542910",
-      "surugayaPrice": 360,
+      "surugayaUrl": "/product/detail/GU542982?tenpo_cd=201170",
+      "surugayaPrice": 280,
       "surugayaSoldOut": true,
-      "raritySlug": "n",
-      "surugayaBuyPrice": null
+      "raritySlug": "n"
     },
     {
       "name": "マグマッグ",
@@ -1525,9 +1524,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542913",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GU542984?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
@@ -2264,7 +2263,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542925",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542996",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"
@@ -2481,16 +2480,15 @@
       "raritySlug": "mirror"
     },
     {
-      "name": "ピカチュウex",
+      "name": "ピカチュウex（Bランク）",
       "cardNumber": "227/742",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "雷",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542927",
-      "surugayaPrice": 980,
+      "surugayaUrl": "/product/detail/GU543001?branch_number=0077",
+      "surugayaPrice": 160,
       "surugayaSoldOut": false,
-      "raritySlug": "n",
-      "surugayaBuyPrice": 400
+      "raritySlug": "n"
     },
     {
       "name": "アローラ イシツブテ",
@@ -3237,11 +3235,10 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/detail/GU543013?tenpo_cd=201206",
-      "surugayaPrice": 490,
+      "surugayaUrl": "/product/detail/GU542937?tenpo_cd=201170",
+      "surugayaPrice": 180,
       "surugayaSoldOut": true,
-      "raritySlug": "n",
-      "surugayaBuyPrice": null
+      "raritySlug": "n"
     },
     {
       "name": "ラティオス",
@@ -4107,10 +4104,11 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/detail/GU543025?tenpo_cd=201206",
-      "surugayaPrice": 280,
+      "surugayaUrl": "/product/detail/GU542941?tenpo_cd=201170",
+      "surugayaPrice": 880,
       "surugayaSoldOut": true,
-      "raritySlug": "n"
+      "raritySlug": "n",
+      "surugayaBuyPrice": null
     },
     {
       "name": "イイネイヌ",
@@ -4162,9 +4160,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542942",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GU543027?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
@@ -4679,7 +4677,7 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU543035",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU542949",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"
@@ -5391,6 +5389,17 @@
       "raritySlug": "n"
     },
     {
+      "name": "ノココッチex",
+      "cardNumber": "575/742",
+      "rarity": "ノーマル",
+      "category": "ポケモン",
+      "energyType": "",
+      "surugayaUrl": "/product/detail/GU542960?tenpo_cd=201170",
+      "surugayaPrice": 80,
+      "surugayaSoldOut": true,
+      "raritySlug": "n"
+    },
+    {
       "name": "アオキのノコッチ",
       "cardNumber": "576/742",
       "rarity": "ノーマル",
@@ -6059,9 +6068,9 @@
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU543676",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GU543676?tenpo_cd=201170",
+      "surugayaPrice": 100,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
@@ -7191,7 +7200,7 @@
       "category": "サポート",
       "energyType": "",
       "surugayaUrl": "/product/other/GU542896",
-      "surugayaPrice": 5930,
+      "surugayaPrice": 5880,
       "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 3500

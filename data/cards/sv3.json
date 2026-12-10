@@ -2,7 +2,7 @@
   "pack": "拡張パック「黒炎の支配者」",
   "packSlug": "sv3",
   "source": "surugaya",
-  "collectedAt": "2026-12-09T01:26:53.897Z",
+  "collectedAt": "2026-12-10T00:23:19.856Z",
   "count": 175,
   "cards": [
     {
@@ -1122,9 +1122,9 @@
       "rarity": "RR",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104313",
-      "surugayaPrice": 280,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GN104313",
+      "surugayaPrice": 150,
+      "surugayaSoldOut": true,
       "raritySlug": "rr"
     },
     {
@@ -1764,14 +1764,14 @@
       "surugayaBuyPrice": 1200
     },
     {
-      "name": "アブソルex",
+      "name": "【ランクB】アブソルex",
       "cardNumber": "126/108",
       "rarity": "SR",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104373",
-      "surugayaPrice": 480,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GB104373?tenpo_cd=400451",
+      "surugayaPrice": 340,
+      "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
@@ -1800,14 +1800,14 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "オモダカ",
+      "name": "【ランクB】オモダカ",
       "cardNumber": "129/108",
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104376",
-      "surugayaPrice": 480,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GB104376?tenpo_cd=400451",
+      "surugayaPrice": 380,
+      "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
@@ -1938,10 +1938,9 @@
       "category": "スタジアム",
       "energyType": "",
       "surugayaUrl": "/product/other/GN104387",
-      "surugayaPrice": 470,
+      "surugayaPrice": 180,
       "surugayaSoldOut": true,
-      "raritySlug": "ur",
-      "surugayaBuyPrice": null
+      "raritySlug": "ur"
     },
     {
       "name": "基本ほのおエネルギー",
