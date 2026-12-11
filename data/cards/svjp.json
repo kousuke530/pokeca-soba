@@ -2,8 +2,8 @@
   "pack": "バトルマスターデッキ パオジアンex",
   "packSlug": "svjp",
   "source": "surugaya",
-  "collectedAt": "2026-12-10T00:25:55.182Z",
-  "count": 17,
+  "collectedAt": "2026-12-11T00:30:45.167Z",
+  "count": 18,
   "cards": [
     {
       "name": "オリジンパルキアV",
@@ -189,6 +189,17 @@
       "category": "サポート",
       "energyType": "",
       "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN511239",
+      "surugayaPrice": 160,
+      "surugayaSoldOut": false,
+      "raritySlug": "n"
+    },
+    {
+      "name": "ボスの指令(ゲーチス)",
+      "cardNumber": "018/019",
+      "rarity": "ノーマル",
+      "category": "サポート",
+      "energyType": "",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN511240",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"

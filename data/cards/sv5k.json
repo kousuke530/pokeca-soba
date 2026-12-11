@@ -2,7 +2,7 @@
   "pack": "拡張パック「ワイルドフォース」",
   "packSlug": "sv5k",
   "source": "surugaya",
-  "collectedAt": "2026-12-10T00:25:25.173Z",
+  "collectedAt": "2026-12-11T00:30:15.634Z",
   "count": 100,
   "cards": [
     {
@@ -682,9 +682,9 @@
       "rarity": "ACE",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN369771",
-      "surugayaPrice": 50,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN369771",
+      "surugayaPrice": 160,
+      "surugayaSoldOut": false,
       "raritySlug": "ace"
     },
     {
@@ -1095,16 +1095,16 @@
       "surugayaBuyPrice": 3500
     },
     {
-      "name": "ウガツホムラex",
+      "name": "【ランクB】ウガツホムラex",
       "cardNumber": "098/071",
       "rarity": "UR",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN369807",
-      "surugayaPrice": 880,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GB369807",
+      "surugayaPrice": 911,
+      "surugayaSoldOut": true,
       "raritySlug": "ur",
-      "surugayaBuyPrice": 400
+      "surugayaBuyPrice": null
     },
     {
       "name": "ウネルミナモex",

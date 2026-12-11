@@ -2,7 +2,7 @@
   "pack": "強化拡張パック「ナイトワンダラー」",
   "packSlug": "sv6a",
   "source": "surugaya",
-  "collectedAt": "2026-12-10T00:26:10.067Z",
+  "collectedAt": "2026-12-11T00:30:59.236Z",
   "count": 94,
   "cards": [
     {
@@ -738,10 +738,11 @@
       "rarity": "AR",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "/product/other/GN544649",
-      "surugayaPrice": 218,
-      "surugayaSoldOut": true,
-      "raritySlug": "ar"
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN544649",
+      "surugayaPrice": 580,
+      "surugayaSoldOut": false,
+      "raritySlug": "ar",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ヨマワル",

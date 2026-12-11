@@ -2,7 +2,7 @@
   "pack": "ハイクラスパック 「シャイニートレジャーex」",
   "packSlug": "sv4a",
   "source": "surugaya",
-  "collectedAt": "2026-12-10T00:24:56.927Z",
+  "collectedAt": "2026-12-11T00:29:48.131Z",
   "count": 360,
   "cards": [
     {
@@ -545,14 +545,14 @@
       "raritySlug": "n"
     },
     {
-      "name": "(パラレル)シャリタツ",
+      "name": "シャリタツ",
       "cardNumber": "050/190",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285162",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GN285161?tenpo_cd=410018",
+      "surugayaPrice": 27,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
@@ -605,10 +605,11 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "雷",
-      "surugayaUrl": "/product/other/GN285170",
-      "surugayaPrice": 280,
-      "surugayaSoldOut": true,
-      "raritySlug": "n"
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285170",
+      "surugayaPrice": 580,
+      "surugayaSoldOut": false,
+      "raritySlug": "n",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ライチュウ",
@@ -902,9 +903,9 @@
       "rarity": "RR",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GN285213",
-      "surugayaPrice": 50,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285213",
+      "surugayaPrice": 160,
+      "surugayaSoldOut": false,
       "raritySlug": "rr"
     },
     {
@@ -1733,13 +1734,13 @@
       "raritySlug": "n"
     },
     {
-      "name": "(パラレル)すごいつりざお",
+      "name": "すごいつりざお",
       "cardNumber": "158/190",
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/detail/GN285337?tenpo_cd=201170",
-      "surugayaPrice": 180,
+      "surugayaUrl": "/product/other/GN285336",
+      "surugayaPrice": 50,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -1854,13 +1855,13 @@
       "raritySlug": "n"
     },
     {
-      "name": "勇気のおまもり",
+      "name": "(パラレル)勇気のおまもり",
       "cardNumber": "169/190",
       "rarity": "ノーマル",
       "category": "ポケモンのどうぐ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285358",
-      "surugayaPrice": 46,
+      "surugayaUrl": "/product/other/GN285359",
+      "surugayaPrice": 99,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -2639,9 +2640,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "雷",
-      "surugayaUrl": "/product/other/GN285446",
-      "surugayaPrice": 150,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285446",
+      "surugayaPrice": 280,
+      "surugayaSoldOut": false,
       "raritySlug": "s"
     },
     {
@@ -2817,10 +2818,11 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GN285462",
-      "surugayaPrice": 120,
-      "surugayaSoldOut": true,
-      "raritySlug": "s"
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285462",
+      "surugayaPrice": 380,
+      "surugayaSoldOut": false,
+      "raritySlug": "s",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ネイティ",
@@ -2896,9 +2898,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GN285469",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285469",
       "surugayaPrice": 180,
-      "surugayaSoldOut": true,
+      "surugayaSoldOut": false,
       "raritySlug": "s"
     },
     {
@@ -2997,9 +2999,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GN285478",
-      "surugayaPrice": 110,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285478",
+      "surugayaPrice": 200,
+      "surugayaSoldOut": false,
       "raritySlug": "s"
     },
     {
@@ -3165,9 +3167,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/other/GN285493",
-      "surugayaPrice": 90,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285493",
+      "surugayaPrice": 180,
+      "surugayaSoldOut": false,
       "raritySlug": "s"
     },
     {
@@ -3422,9 +3424,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285516",
-      "surugayaPrice": 580,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285516",
+      "surugayaPrice": 1980,
+      "surugayaSoldOut": false,
       "raritySlug": "s",
       "surugayaBuyPrice": 1000
     },
@@ -3446,9 +3448,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285518",
-      "surugayaPrice": 80,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285518",
+      "surugayaPrice": 180,
+      "surugayaSoldOut": false,
       "raritySlug": "s"
     },
     {
@@ -3512,9 +3514,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285524",
-      "surugayaPrice": 1100,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285524",
+      "surugayaPrice": 1080,
+      "surugayaSoldOut": false,
       "raritySlug": "s",
       "surugayaBuyPrice": 400
     },
@@ -3524,9 +3526,9 @@
       "rarity": "S",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285525",
-      "surugayaPrice": 420,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285525",
+      "surugayaPrice": 1080,
+      "surugayaSoldOut": false,
       "raritySlug": "s",
       "surugayaBuyPrice": 500
     },
@@ -3782,9 +3784,9 @@
       "rarity": "AR",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/other/GN285548",
-      "surugayaPrice": 1710,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285548",
+      "surugayaPrice": 1980,
+      "surugayaSoldOut": false,
       "raritySlug": "ar",
       "surugayaBuyPrice": 800
     },
@@ -3950,9 +3952,9 @@
       "rarity": "UR",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "/product/other/GN285562",
-      "surugayaPrice": 450,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285562",
+      "surugayaPrice": 580,
+      "surugayaSoldOut": false,
       "raritySlug": "ur",
       "surugayaBuyPrice": null
     },

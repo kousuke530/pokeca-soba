@@ -2,7 +2,7 @@
   "pack": "強化拡張パック「熱風のアリーナ」",
   "packSlug": "sv9a",
   "source": "surugaya",
-  "collectedAt": "2026-12-10T00:28:18.255Z",
+  "collectedAt": "2026-12-11T00:33:07.476Z",
   "count": 92,
   "cards": [
     {
@@ -187,9 +187,9 @@
       "rarity": "R",
       "category": "ポケモン",
       "energyType": "炎",
-      "surugayaUrl": "/product/other/GN923808",
-      "surugayaPrice": 116,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN923808",
+      "surugayaPrice": 180,
+      "surugayaSoldOut": false,
       "raritySlug": "r"
     },
     {
@@ -931,9 +931,9 @@
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN923785",
-      "surugayaPrice": 510,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN923785",
+      "surugayaPrice": 580,
+      "surugayaSoldOut": false,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
