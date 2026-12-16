@@ -2,7 +2,7 @@
   "pack": "ハイクラスパック 「テラスタルフェスex」",
   "packSlug": "sv8a",
   "source": "surugaya",
-  "collectedAt": "2026-12-15T00:15:54.234Z",
+  "collectedAt": "2026-12-16T01:27:22.456Z",
   "count": 482,
   "cards": [
     {
@@ -235,7 +235,7 @@
       "category": "ポケモン",
       "energyType": "草",
       "surugayaUrl": "/product/other/GN764594",
-      "surugayaPrice": 250,
+      "surugayaPrice": 270,
       "surugayaSoldOut": true,
       "raritySlug": "mb"
     },
@@ -411,7 +411,7 @@
       "category": "ポケモン",
       "energyType": "草",
       "surugayaUrl": "/product/other/GN764599",
-      "surugayaPrice": 110,
+      "surugayaPrice": 120,
       "surugayaSoldOut": true,
       "raritySlug": "mb"
     },
@@ -599,7 +599,7 @@
       "category": "ポケモン",
       "energyType": "炎",
       "surugayaUrl": "/product/other/GN764558",
-      "surugayaPrice": 100,
+      "surugayaPrice": 150,
       "surugayaSoldOut": true,
       "raritySlug": "rr"
     },
@@ -821,7 +821,7 @@
       "category": "ポケモン",
       "energyType": "水",
       "surugayaUrl": "/product/other/GN764753",
-      "surugayaPrice": 250,
+      "surugayaPrice": 290,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -1114,7 +1114,7 @@
       "category": "ポケモン",
       "energyType": "水",
       "surugayaUrl": "/product/other/GN764761",
-      "surugayaPrice": 250,
+      "surugayaPrice": 280,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -1390,7 +1390,7 @@
       "category": "ポケモン",
       "energyType": "雷",
       "surugayaUrl": "/product/other/GN764768",
-      "surugayaPrice": 220,
+      "surugayaPrice": 280,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -1690,7 +1690,7 @@
       "category": "ポケモン",
       "energyType": "超",
       "surugayaUrl": "/product/other/GN764776",
-      "surugayaPrice": 347,
+      "surugayaPrice": 340,
       "surugayaSoldOut": true,
       "raritySlug": "mirror",
       "surugayaBuyPrice": null
@@ -1869,9 +1869,10 @@
       "category": "ポケモン",
       "energyType": "超",
       "surugayaUrl": "/product/other/GN764781",
-      "surugayaPrice": 250,
+      "surugayaPrice": 350,
       "surugayaSoldOut": true,
-      "raritySlug": "mirror"
+      "raritySlug": "mirror",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ニンフィアex",
@@ -2046,9 +2047,10 @@
       "category": "ポケモン",
       "energyType": "超",
       "surugayaUrl": "/product/other/GN764642",
-      "surugayaPrice": 290,
+      "surugayaPrice": 450,
       "surugayaSoldOut": true,
-      "raritySlug": "mb"
+      "raritySlug": "mb",
+      "surugayaBuyPrice": null
     },
     {
       "name": "マシマシラ",
@@ -2876,7 +2878,7 @@
       "category": "ポケモン",
       "energyType": "鋼",
       "surugayaUrl": "/product/other/GN764664",
-      "surugayaPrice": 180,
+      "surugayaPrice": 200,
       "surugayaSoldOut": true,
       "raritySlug": "mb"
     },
@@ -2887,7 +2889,7 @@
       "category": "ポケモン",
       "energyType": "鋼",
       "surugayaUrl": "/product/other/GN764808",
-      "surugayaPrice": 162,
+      "surugayaPrice": 225,
       "surugayaSoldOut": true,
       "raritySlug": "mirror"
     },
@@ -5189,7 +5191,7 @@
       "category": "ポケモン",
       "energyType": "鋼",
       "surugayaUrl": "/product/other/GN764520",
-      "surugayaPrice": 600,
+      "surugayaPrice": 590,
       "surugayaSoldOut": true,
       "raritySlug": "sar",
       "surugayaBuyPrice": 300
@@ -5212,11 +5214,11 @@
       "rarity": "SAR",
       "category": "ポケモン",
       "energyType": "ドラゴン",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN764522",
-      "surugayaPrice": 1180,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GN892303?tenpo_cd=400479",
+      "surugayaPrice": 1280,
+      "surugayaSoldOut": true,
       "raritySlug": "sar",
-      "surugayaBuyPrice": 500
+      "surugayaBuyPrice": null
     },
     {
       "name": "イーブイex",
