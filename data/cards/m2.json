@@ -2,7 +2,7 @@
   "pack": "拡張パック「インフェルノX」",
   "packSlug": "m2",
   "source": "surugaya",
-  "collectedAt": "2026-12-17T00:38:18.274Z",
+  "collectedAt": "2026-12-18T03:08:27.912Z",
   "count": 116,
   "cards": [
     {
@@ -562,9 +562,9 @@
       "rarity": "RR",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU427986",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU427986",
+      "surugayaPrice": 120,
+      "surugayaSoldOut": true,
       "raritySlug": "rr"
     },
     {
@@ -849,7 +849,7 @@
       "category": "サポート",
       "energyType": "",
       "surugayaUrl": "/product/other/GU428020",
-      "surugayaPrice": 110,
+      "surugayaPrice": 120,
       "surugayaSoldOut": true,
       "raritySlug": "u"
     },
@@ -1213,7 +1213,7 @@
       "category": "エネルギー",
       "energyType": "",
       "surugayaUrl": "/product/other/GU427968",
-      "surugayaPrice": 150,
+      "surugayaPrice": 136,
       "surugayaSoldOut": true,
       "raritySlug": "sr"
     },
