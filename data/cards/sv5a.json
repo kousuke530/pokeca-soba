@@ -2,7 +2,7 @@
   "pack": "強化拡張パック「クリムゾンヘイズ」",
   "packSlug": "sv5a",
   "source": "surugaya",
-  "collectedAt": "2026-12-19T07:07:36.742Z",
+  "collectedAt": "2026-12-20T03:53:33.695Z",
   "count": 96,
   "cards": [
     {
@@ -989,16 +989,16 @@
       "surugayaBuyPrice": 500
     },
     {
-      "name": "ヤバソチャex",
+      "name": "【ランクB】ヤバソチャex",
       "cardNumber": "089/066",
       "rarity": "SAR",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN446075",
-      "surugayaPrice": 1580,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GB446075?tenpo_cd=400483",
+      "surugayaPrice": 1160,
+      "surugayaSoldOut": true,
       "raritySlug": "sar",
-      "surugayaBuyPrice": 800
+      "surugayaBuyPrice": null
     },
     {
       "name": "ゲッコウガex",

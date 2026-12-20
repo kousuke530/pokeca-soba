@@ -2,7 +2,7 @@
   "pack": "ハイクラスパック 「シャイニートレジャーex」",
   "packSlug": "sv4a",
   "source": "surugaya",
-  "collectedAt": "2026-12-19T07:06:55.942Z",
+  "collectedAt": "2026-12-20T03:52:53.853Z",
   "count": 360,
   "cards": [
     {
@@ -83,12 +83,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "(パラレル)クヌギダマ",
+      "name": "クヌギダマ",
       "cardNumber": "008/190",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285097",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285096",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"
@@ -391,13 +391,13 @@
       "raritySlug": "rr"
     },
     {
-      "name": "(パラレル)ヤドン",
+      "name": "ヤドン",
       "cardNumber": "036/190",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "水",
-      "surugayaUrl": "/product/detail/GN285140?tenpo_cd=201206",
-      "surugayaPrice": 90,
+      "surugayaUrl": "/product/detail/GN285139?tenpo_cd=410018",
+      "surugayaPrice": 19,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -986,12 +986,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "バウッツェル",
+      "name": "(パラレル)バウッツェル",
       "cardNumber": "090/190",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285225",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285226",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"
@@ -1657,12 +1657,12 @@
       "raritySlug": "n"
     },
     {
-      "name": "パフュートン",
+      "name": "(パラレル)パフュートン",
       "cardNumber": "151/190",
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285323",
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285324",
       "surugayaPrice": 160,
       "surugayaSoldOut": false,
       "raritySlug": "n"
@@ -1745,14 +1745,14 @@
       "raritySlug": "n"
     },
     {
-      "name": "ネストボール",
+      "name": "(パラレル)ネストボール",
       "cardNumber": "159/190",
       "rarity": "ノーマル",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285338",
-      "surugayaPrice": 120,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285339",
+      "surugayaPrice": 280,
+      "surugayaSoldOut": false,
       "raritySlug": "n"
     },
     {
@@ -1855,13 +1855,13 @@
       "raritySlug": "n"
     },
     {
-      "name": "勇気のおまもり",
+      "name": "(パラレル)勇気のおまもり",
       "cardNumber": "169/190",
       "rarity": "ノーマル",
       "category": "ポケモンのどうぐ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285358",
-      "surugayaPrice": 46,
+      "surugayaUrl": "/product/other/GN285359",
+      "surugayaPrice": 99,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -1976,15 +1976,16 @@
       "raritySlug": "n"
     },
     {
-      "name": "ペパー",
+      "name": "(パラレル)ペパー",
       "cardNumber": "180/190",
       "rarity": "ノーマル",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285377",
-      "surugayaPrice": 160,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285378",
+      "surugayaPrice": 380,
       "surugayaSoldOut": false,
-      "raritySlug": "n"
+      "raritySlug": "n",
+      "surugayaBuyPrice": null
     },
     {
       "name": "ボスの指令(ゲーチス)",
@@ -2075,13 +2076,13 @@
       "raritySlug": "n"
     },
     {
-      "name": "リバーサルエネルギー",
+      "name": "(パラレル)リバーサルエネルギー",
       "cardNumber": "189/190",
       "rarity": "ノーマル",
       "category": "エネルギー",
       "energyType": "",
-      "surugayaUrl": "/product/other/GN285394",
-      "surugayaPrice": 37,
+      "surugayaUrl": "/product/other/GN285395",
+      "surugayaPrice": 120,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -3619,16 +3620,16 @@
       "raritySlug": "ssr"
     },
     {
-      "name": "【ランクB】ミュウex",
+      "name": "ミュウex",
       "cardNumber": "327/190",
       "rarity": "SSR",
       "category": "ポケモン",
       "energyType": "超",
-      "surugayaUrl": "/product/detail/GB285534?tenpo_cd=201206",
-      "surugayaPrice": 1490,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285534",
+      "surugayaPrice": 2380,
+      "surugayaSoldOut": false,
       "raritySlug": "ssr",
-      "surugayaBuyPrice": null
+      "surugayaBuyPrice": 1000
     },
     {
       "name": "サーナイトex",
@@ -4006,16 +4007,16 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "【ランクB】コライドンex",
+      "name": "コライドンex",
       "cardNumber": "360/190",
       "rarity": "UR",
       "category": "ポケモン",
       "energyType": "闘",
-      "surugayaUrl": "/product/detail/GB285567?tenpo_cd=201206",
-      "surugayaPrice": 990,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN285567",
+      "surugayaPrice": 970,
+      "surugayaSoldOut": false,
       "raritySlug": "ur",
-      "surugayaBuyPrice": null
+      "surugayaBuyPrice": 500
     }
   ]
 }

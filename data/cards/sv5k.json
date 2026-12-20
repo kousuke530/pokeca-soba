@@ -2,7 +2,7 @@
   "pack": "拡張パック「ワイルドフォース」",
   "packSlug": "sv5k",
   "source": "surugaya",
-  "collectedAt": "2026-12-19T07:07:25.083Z",
+  "collectedAt": "2026-12-20T03:53:22.465Z",
   "count": 100,
   "cards": [
     {
@@ -1011,14 +1011,14 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "ビワ",
+      "name": "【ランクB】ビワ",
       "cardNumber": "091/071",
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN369800",
-      "surugayaPrice": 480,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/detail/GB369800?tenpo_cd=400388",
+      "surugayaPrice": 1000,
+      "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
