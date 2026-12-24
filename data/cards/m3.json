@@ -2,7 +2,7 @@
   "pack": "拡張パック「ムニキスゼロ」",
   "packSlug": "m3",
   "source": "surugaya",
-  "collectedAt": "2026-12-23T01:04:22.705Z",
+  "collectedAt": "2026-12-24T03:04:55.893Z",
   "count": 117,
   "cards": [
     {
@@ -66,7 +66,7 @@
       "rarity": "R",
       "category": "ポケモン",
       "energyType": "草",
-      "surugayaUrl": "/product/other/GU584322",
+      "surugayaUrl": "/product/detail/GU584322?tenpo_cd=410018",
       "surugayaPrice": 22,
       "surugayaSoldOut": true,
       "raritySlug": "r"
@@ -804,7 +804,7 @@
       "rarity": "U",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584351",
+      "surugayaUrl": "/product/detail/GU584351?tenpo_cd=201170",
       "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "u"
@@ -815,8 +815,8 @@
       "rarity": "U",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584352",
-      "surugayaPrice": 50,
+      "surugayaUrl": "/product/detail/GU584352?tenpo_cd=201170",
+      "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "u"
     },
@@ -826,7 +826,7 @@
       "rarity": "U",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584353",
+      "surugayaUrl": "/product/detail/GU584353?tenpo_cd=201170",
       "surugayaPrice": 80,
       "surugayaSoldOut": true,
       "raritySlug": "u"
@@ -837,7 +837,7 @@
       "rarity": "U",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584354",
+      "surugayaUrl": "/product/detail/GU584354?tenpo_cd=201170",
       "surugayaPrice": 50,
       "surugayaSoldOut": true,
       "raritySlug": "u"
@@ -870,9 +870,9 @@
       "rarity": "R",
       "category": "エネルギー",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584328",
-      "surugayaPrice": 370,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU584328",
+      "surugayaPrice": 580,
+      "surugayaSoldOut": false,
       "raritySlug": "r",
       "surugayaBuyPrice": null
     },
@@ -1112,9 +1112,9 @@
       "rarity": "SR",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584291",
-      "surugayaPrice": 1400,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU584291",
+      "surugayaPrice": 2280,
+      "surugayaSoldOut": false,
       "raritySlug": "sr",
       "surugayaBuyPrice": 1000
     },
@@ -1125,7 +1125,7 @@
       "category": "グッズ",
       "energyType": "",
       "surugayaUrl": "/product/other/GU584292",
-      "surugayaPrice": 220,
+      "surugayaPrice": 180,
       "surugayaSoldOut": true,
       "raritySlug": "sr"
     },
@@ -1147,7 +1147,7 @@
       "category": "グッズ",
       "energyType": "",
       "surugayaUrl": "/product/other/GU584294",
-      "surugayaPrice": 400,
+      "surugayaPrice": 390,
       "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
@@ -1158,9 +1158,9 @@
       "rarity": "SR",
       "category": "グッズ",
       "energyType": "",
-      "surugayaUrl": "/product/other/GU584295",
-      "surugayaPrice": 260,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU584295",
+      "surugayaPrice": 280,
+      "surugayaSoldOut": false,
       "raritySlug": "sr"
     },
     {
@@ -1217,9 +1217,9 @@
       "rarity": "SR",
       "category": "スタジアム",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU584300",
-      "surugayaPrice": 180,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU584300",
+      "surugayaPrice": 120,
+      "surugayaSoldOut": true,
       "raritySlug": "sr"
     },
     {
