@@ -2,7 +2,7 @@
   "pack": "スタートデッキ100 バトルコレクション",
   "packSlug": "mc",
   "source": "surugaya",
-  "collectedAt": "2026-12-26T09:52:27.710Z",
+  "collectedAt": "2026-12-27T04:16:00.233Z",
   "count": 662,
   "cards": [
     {
@@ -2488,9 +2488,10 @@
       "category": "ポケモン",
       "energyType": "雷",
       "surugayaUrl": "/product/other/GU543001",
-      "surugayaPrice": 250,
+      "surugayaPrice": 370,
       "surugayaSoldOut": true,
-      "raritySlug": "n"
+      "raritySlug": "n",
+      "surugayaBuyPrice": null
     },
     {
       "name": "アローラ イシツブテ",
