@@ -2,7 +2,7 @@
   "pack": "拡張パック「ロケット団の栄光」",
   "packSlug": "sv10",
   "source": "surugaya",
-  "collectedAt": "2026-12-29T05:33:11.662Z",
+  "collectedAt": "2026-12-30T06:49:04.052Z",
   "count": 132,
   "cards": [
     {
@@ -1316,9 +1316,9 @@
       "rarity": "SR",
       "category": "ポケモン",
       "energyType": "",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU166819",
-      "surugayaPrice": 780,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU166819",
+      "surugayaPrice": 390,
+      "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": 300
     },
@@ -1364,8 +1364,8 @@
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/detail/GU166823?tenpo_cd=400500",
-      "surugayaPrice": 2150,
+      "surugayaUrl": "/product/detail/GU166823?tenpo_cd=400506",
+      "surugayaPrice": 3980,
       "surugayaSoldOut": true,
       "raritySlug": "sr",
       "surugayaBuyPrice": 1500

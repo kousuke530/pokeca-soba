@@ -2,7 +2,7 @@
   "pack": "スタートデッキ100 バトルコレクション",
   "packSlug": "mc",
   "source": "surugaya",
-  "collectedAt": "2026-12-29T05:37:10.376Z",
+  "collectedAt": "2026-12-30T06:53:12.077Z",
   "count": 662,
   "cards": [
     {
@@ -4617,9 +4617,9 @@
       "rarity": "ノーマル",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GU543033",
-      "surugayaPrice": 160,
-      "surugayaSoldOut": false,
+      "surugayaUrl": "/product/other/GU542948",
+      "surugayaPrice": 100,
+      "surugayaSoldOut": true,
       "raritySlug": "n"
     },
     {
@@ -7057,7 +7057,7 @@
       "category": "ポケモン",
       "energyType": "草",
       "surugayaUrl": "/product/other/GU542883",
-      "surugayaPrice": 1670,
+      "surugayaPrice": 1640,
       "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 1300
@@ -7117,7 +7117,7 @@
       "category": "ポケモン",
       "energyType": "超",
       "surugayaUrl": "/product/other/GU542888",
-      "surugayaPrice": 1260,
+      "surugayaPrice": 1230,
       "surugayaSoldOut": true,
       "raritySlug": "n",
       "surugayaBuyPrice": 800

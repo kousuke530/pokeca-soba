@@ -2,7 +2,7 @@
   "pack": "拡張パック「黒炎の支配者」",
   "packSlug": "sv3",
   "source": "surugaya",
-  "collectedAt": "2026-12-29T05:28:12.919Z",
+  "collectedAt": "2026-12-30T06:43:48.503Z",
   "count": 175,
   "cards": [
     {
@@ -12,7 +12,7 @@
       "category": "ポケモン",
       "energyType": "炎",
       "surugayaUrl": "/product/other/GN104843",
-      "surugayaPrice": 260,
+      "surugayaPrice": 290,
       "surugayaSoldOut": true,
       "raritySlug": "n"
     },
@@ -1763,14 +1763,14 @@
       "surugayaBuyPrice": 1200
     },
     {
-      "name": "【ランクB】アブソルex",
+      "name": "アブソルex",
       "cardNumber": "126/108",
       "rarity": "SR",
       "category": "ポケモン",
       "energyType": "悪",
-      "surugayaUrl": "/product/detail/GB104373?tenpo_cd=400451",
-      "surugayaPrice": 330,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104373",
+      "surugayaPrice": 480,
+      "surugayaSoldOut": false,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
@@ -1799,14 +1799,14 @@
       "surugayaBuyPrice": null
     },
     {
-      "name": "【ランクB】オモダカ",
+      "name": "オモダカ",
       "cardNumber": "129/108",
       "rarity": "SR",
       "category": "サポート",
       "energyType": "",
-      "surugayaUrl": "/product/detail/GB104376?tenpo_cd=400451",
-      "surugayaPrice": 370,
-      "surugayaSoldOut": true,
+      "surugayaUrl": "https://www.suruga-ya.jp/product/detail/GN104376",
+      "surugayaPrice": 480,
+      "surugayaSoldOut": false,
       "raritySlug": "sr",
       "surugayaBuyPrice": null
     },
